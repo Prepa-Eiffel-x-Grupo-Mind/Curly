@@ -1,0 +1,19 @@
+{
+  "name": "test-node-poscres",
+  "version": "1.0.0",
+  "description": "Conexion de posgres",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "posgres"
+  ],
+  "author": "abdiel",
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.8.0"
+  }
+}
